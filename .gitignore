@@ -1,0 +1,11 @@
+/output/renders/
+/output/scenes/
+*.blend[0-9]*
+*.blend@
+*.blend.tmp
+*.blend
+*.tmp
+*~
+__pycache__/
+*.py[cod]
+.pytest_cache/
