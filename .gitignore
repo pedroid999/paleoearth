@@ -9,3 +9,7 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+
+/data/raw/gebco_2026/mallorca_menorca/
+/output/003_gebco/
+/experiments/003_gebco/.venv/
