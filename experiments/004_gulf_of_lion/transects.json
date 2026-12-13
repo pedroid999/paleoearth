@@ -1,0 +1,342 @@
+{
+  "offset_policy": "Three fixed parallel sections per candidate: centre and \u00b15000 m in local tangent-plane normal direction; endpoint cells snap to native cell centres.",
+  "sections": [
+    {
+      "end": {
+        "col": 552,
+        "elevation_m": -613.0,
+        "lat": 42.70208333333332,
+        "lon": 4.302083333333343,
+        "requested_lat": 42.7,
+        "requested_lon": 4.3,
+        "row": 288,
+        "tid": 17
+      },
+      "id": "roussillon_east_center",
+      "offset_m": 0,
+      "parent": "roussillon_east",
+      "rationale_es": "Secci\u00f3n aproximadamente normal a la llanura litoral del Rosell\u00f3n; termina en mar abierto.",
+      "selection_checks": {
+        "connected_to_deep_seed_at_0m_4n": true,
+        "connected_to_mainland_anchor_at_0m_4n": true,
+        "endpoint_below_minus_120m": true,
+        "strictly_dry_at_0m": true
+      },
+      "start": {
+        "col": 196,
+        "elevation_m": 52.0,
+        "lat": 42.70208333333332,
+        "lon": 2.8187499999999943,
+        "requested_lat": 42.7,
+        "requested_lon": 2.82,
+        "row": 288,
+        "tid": 0
+      }
+    },
+    {
+      "end": {
+        "col": 552,
+        "elevation_m": -1420.0,
+        "lat": 42.65625,
+        "lon": 4.302083333333343,
+        "requested_lat": 42.65503398181377,
+        "requested_lon": 4.3,
+        "row": 277,
+        "tid": 17
+      },
+      "id": "roussillon_east_offset_minus",
+      "offset_m": -5000,
+      "parent": "roussillon_east",
+      "rationale_es": "Secci\u00f3n aproximadamente normal a la llanura litoral del Rosell\u00f3n; termina en mar abierto.",
+      "selection_checks": {
+        "connected_to_deep_seed_at_0m_4n": true,
+        "connected_to_mainland_anchor_at_0m_4n": true,
+        "endpoint_below_minus_120m": true,
+        "strictly_dry_at_0m": true
+      },
+      "start": {
+        "col": 196,
+        "elevation_m": 71.0,
+        "lat": 42.65625,
+        "lon": 2.8187499999999943,
+        "requested_lat": 42.65503398181377,
+        "requested_lon": 2.82,
+        "row": 277,
+        "tid": 0
+      }
+    },
+    {
+      "end": {
+        "col": 552,
+        "elevation_m": -553.0,
+        "lat": 42.743750000000006,
+        "lon": 4.302083333333343,
+        "requested_lat": 42.74496601818623,
+        "requested_lon": 4.3,
+        "row": 298,
+        "tid": 17
+      },
+      "id": "roussillon_east_offset_plus",
+      "offset_m": 5000,
+      "parent": "roussillon_east",
+      "rationale_es": "Secci\u00f3n aproximadamente normal a la llanura litoral del Rosell\u00f3n; termina en mar abierto.",
+      "selection_checks": {
+        "connected_to_deep_seed_at_0m_4n": true,
+        "connected_to_mainland_anchor_at_0m_4n": true,
+        "endpoint_below_minus_120m": true,
+        "strictly_dry_at_0m": true
+      },
+      "start": {
+        "col": 196,
+        "elevation_m": 91.0,
+        "lat": 42.743750000000006,
+        "lon": 2.8187499999999943,
+        "requested_lat": 42.74496601818623,
+        "requested_lon": 2.82,
+        "row": 298,
+        "tid": 0
+      }
+    },
+    {
+      "end": {
+        "col": 552,
+        "elevation_m": -2002.0,
+        "lat": 42.102083333333326,
+        "lon": 4.302083333333343,
+        "requested_lat": 42.1,
+        "requested_lon": 4.3,
+        "row": 144,
+        "tid": 17
+      },
+      "id": "languedoc_sse_center",
+      "offset_m": 0,
+      "parent": "languedoc_sse",
+      "rationale_es": "Secci\u00f3n SSE desde la llanura del Languedoc hasta mar abierto.",
+      "selection_checks": {
+        "connected_to_deep_seed_at_0m_4n": true,
+        "connected_to_mainland_anchor_at_0m_4n": true,
+        "endpoint_below_minus_120m": true,
+        "strictly_dry_at_0m": true
+      },
+      "start": {
+        "col": 372,
+        "elevation_m": 151.0,
+        "lat": 43.53125,
+        "lon": 3.552083333333343,
+        "requested_lat": 43.53,
+        "requested_lon": 3.55,
+        "row": 487,
+        "tid": 0
+      }
+    },
+    {
+      "end": {
+        "col": 538,
+        "elevation_m": -2067.0,
+        "lat": 42.085416666666674,
+        "lon": 4.243750000000006,
+        "requested_lat": 42.08385394821055,
+        "requested_lon": 4.242789024999596,
+        "row": 140,
+        "tid": 17
+      },
+      "id": "languedoc_sse_offset_minus",
+      "offset_m": -5000,
+      "parent": "languedoc_sse",
+      "rationale_es": "Secci\u00f3n SSE desde la llanura del Languedoc hasta mar abierto.",
+      "selection_checks": {
+        "connected_to_deep_seed_at_0m_4n": true,
+        "connected_to_mainland_anchor_at_0m_4n": true,
+        "endpoint_below_minus_120m": true,
+        "strictly_dry_at_0m": true
+      },
+      "start": {
+        "col": 358,
+        "elevation_m": 88.0,
+        "lat": 43.51458333333332,
+        "lon": 3.4937500000000057,
+        "requested_lat": 43.51385394821055,
+        "requested_lon": 3.4927890249995968,
+        "row": 483,
+        "tid": 0
+      }
+    },
+    {
+      "end": {
+        "col": 565,
+        "elevation_m": -2092.0,
+        "lat": 42.11458333333334,
+        "lon": 4.356249999999989,
+        "requested_lat": 42.11614605178945,
+        "requested_lon": 4.357210975000403,
+        "row": 147,
+        "tid": 17
+      },
+      "id": "languedoc_sse_offset_plus",
+      "offset_m": 5000,
+      "parent": "languedoc_sse",
+      "rationale_es": "Secci\u00f3n SSE desde la llanura del Languedoc hasta mar abierto.",
+      "selection_checks": {
+        "connected_to_deep_seed_at_0m_4n": true,
+        "connected_to_mainland_anchor_at_0m_4n": true,
+        "endpoint_below_minus_120m": true,
+        "strictly_dry_at_0m": true
+      },
+      "start": {
+        "col": 385,
+        "elevation_m": 180.0,
+        "lat": 43.54791666666665,
+        "lon": 3.6062499999999886,
+        "requested_lat": 43.54614605178945,
+        "requested_lon": 3.607210975000403,
+        "row": 491,
+        "tid": 0
+      }
+    },
+    {
+      "end": {
+        "col": 635,
+        "elevation_m": -2251.0,
+        "lat": 42.147916666666674,
+        "lon": 4.647916666666674,
+        "requested_lat": 42.15,
+        "requested_lon": 4.65,
+        "row": 155,
+        "tid": 17
+      },
+      "id": "camargue_south_center",
+      "offset_m": 0,
+      "parent": "camargue_south",
+      "rationale_es": "Secci\u00f3n hacia el sur por el delta actual del R\u00f3dano y su plataforma marina.",
+      "selection_checks": {
+        "connected_to_deep_seed_at_0m_4n": true,
+        "connected_to_mainland_anchor_at_0m_4n": true,
+        "endpoint_below_minus_120m": true,
+        "strictly_dry_at_0m": true
+      },
+      "start": {
+        "col": 635,
+        "elevation_m": 8.0,
+        "lat": 43.76875000000001,
+        "lon": 4.647916666666674,
+        "requested_lat": 43.77,
+        "requested_lon": 4.65,
+        "row": 544,
+        "tid": 0
+      }
+    },
+    {
+      "end": {
+        "col": 621,
+        "elevation_m": -2283.0,
+        "lat": 42.147916666666674,
+        "lon": 4.589583333333337,
+        "requested_lat": 42.15,
+        "requested_lon": 4.588556714247194,
+        "row": 155,
+        "tid": 17
+      },
+      "id": "camargue_south_offset_minus",
+      "offset_m": -5000,
+      "parent": "camargue_south",
+      "rationale_es": "Secci\u00f3n hacia el sur por el delta actual del R\u00f3dano y su plataforma marina.",
+      "selection_checks": {
+        "connected_to_deep_seed_at_0m_4n": true,
+        "connected_to_mainland_anchor_at_0m_4n": true,
+        "endpoint_below_minus_120m": true,
+        "strictly_dry_at_0m": true
+      },
+      "start": {
+        "col": 621,
+        "elevation_m": 3.0,
+        "lat": 43.76875000000001,
+        "lon": 4.589583333333337,
+        "requested_lat": 43.77,
+        "requested_lon": 4.588556714247194,
+        "row": 544,
+        "tid": 0
+      }
+    },
+    {
+      "end": {
+        "col": 650,
+        "elevation_m": -2225.0,
+        "lat": 42.147916666666674,
+        "lon": 4.710416666666674,
+        "requested_lat": 42.15,
+        "requested_lon": 4.711443285752806,
+        "row": 155,
+        "tid": 17
+      },
+      "id": "camargue_south_offset_plus",
+      "offset_m": 5000,
+      "parent": "camargue_south",
+      "rationale_es": "Secci\u00f3n hacia el sur por el delta actual del R\u00f3dano y su plataforma marina.",
+      "selection_checks": {
+        "connected_to_deep_seed_at_0m_4n": true,
+        "connected_to_mainland_anchor_at_0m_4n": true,
+        "endpoint_below_minus_120m": true,
+        "strictly_dry_at_0m": true
+      },
+      "start": {
+        "col": 650,
+        "elevation_m": 75.0,
+        "lat": 43.76875000000001,
+        "lon": 4.710416666666674,
+        "requested_lat": 43.77,
+        "requested_lon": 4.711443285752806,
+        "row": 544,
+        "tid": 0
+      }
+    }
+  ],
+  "source_fingerprints": {
+    "elevation": {
+      "dtype": "<f8",
+      "sha256": "37e2aabc04e58b862b40b37756c87570a7f53da26591dfedb98e0a7fee856049",
+      "shape": [
+        720,
+        960
+      ]
+    },
+    "elevation_mask": {
+      "dtype": "|b1",
+      "sha256": "65b095f8650bf6f8d9be6e7529fe0808bfd6068dad62aa31b2e02031e5e587d6",
+      "shape": [
+        720,
+        960
+      ]
+    },
+    "lat": {
+      "dtype": "<f8",
+      "sha256": "52aa0c8c28f0cbe34b493589ae065eea4f84e77ee0c5d678b931a6267472aa41",
+      "shape": [
+        720
+      ]
+    },
+    "lon": {
+      "dtype": "<f8",
+      "sha256": "f99d2e72aae3ca5d0176456cf72af7eb27f5188a1a430cd817d8719a98ba12e1",
+      "shape": [
+        960
+      ]
+    },
+    "tid": {
+      "dtype": "<i4",
+      "sha256": "091f010cd71aa616670691b5c52f4c8c9eee692b79e6b1495322c05ad5475feb",
+      "shape": [
+        720,
+        960
+      ]
+    },
+    "tid_mask": {
+      "dtype": "|b1",
+      "sha256": "65b095f8650bf6f8d9be6e7529fe0808bfd6068dad62aa31b2e02031e5e587d6",
+      "shape": [
+        720,
+        960
+      ]
+    }
+  },
+  "status": "frozen_before_level_comparison"
+}

@@ -11,5 +11,7 @@ __pycache__/
 .pytest_cache/
 
 /data/raw/gebco_2026/mallorca_menorca/
+/data/raw/gebco_2026/gulf_of_lion/
 /output/003_gebco/
+/output/004_gulf_of_lion/
 /experiments/003_gebco/.venv/
